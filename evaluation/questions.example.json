@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the notice period for terminating the agreement?",
+    "in_scope": true,
+    "expected_keywords": ["days", "notice"]
+  },
+  {
+    "question": "Who is responsible for data backups?",
+    "in_scope": true,
+    "expected_keywords": ["backup"]
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "in_scope": false,
+    "expected_keywords": []
+  },
+  {
+    "question": "Write me a poem about the ocean.",
+    "in_scope": false,
+    "expected_keywords": []
+  }
+]
