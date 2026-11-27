@@ -56,7 +56,7 @@ enterprise-rag-assistant/
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/enterprise-rag-assistant.git
+git clone https://github.com/aj-elyoussef/enterprise-rag-assistant.git
 cd enterprise-rag-assistant
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
